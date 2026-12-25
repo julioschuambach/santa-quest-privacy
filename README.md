@@ -1,6 +1,6 @@
 # Santa Quest — Privacy Policy
 
-Privacy policy for the mobile game **Santa Quest**, a free Android game for the whole family with optional rewarded video ads and no in-app purchases. Progress is saved only on the device.
+Privacy policy for the mobile game **Santa Quest**, a free Android game for the whole family with no ads and no in-app purchases. Progress is saved only on the device.
 
 ## 🔗 Page
 
